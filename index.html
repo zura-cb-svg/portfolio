@@ -1111,6 +1111,17 @@
                 transition-duration: 0.01ms !important;
             }
         }
+    
+        .vault-feature {border-top:1px solid #386961;background:radial-gradient(ellipse at 75% 12%,#112723 0%,transparent 65%);}
+        .vault-kicker {color:var(--accent);font:.76rem var(--mono);letter-spacing:.07em;margin-top:.8rem;}
+        .vault-shot {margin:0 0 1.2rem;border:1px solid #34534d;border-radius:10px;overflow:hidden;background:var(--surface);}
+        .vault-shot img {width:100%;height:auto;}
+        .vault-shot figcaption,.vault-caption {font:.72rem var(--mono);color:var(--muted);padding:.7rem;}
+        .vault-caption {padding:.9rem 0;}
+        .vault-flow {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.5rem;margin-bottom:1.5rem;}
+        .vault-flow span {border:1px solid #34534d;border-radius:5px;color:var(--accent);background:#11201f;padding:.75rem .4rem;font:.72rem var(--mono);text-align:center;overflow-wrap:anywhere;}
+        @media(max-width:420px){.vault-flow{grid-template-columns:1fr;}.vault-flow span{text-align:left;}}
+
     </style>
 </head>
 
@@ -1501,11 +1512,40 @@
 
             </div>
 
+
+            <!-- VAULT flagship -->
+            <article class="scene vault-feature" id="vault" aria-labelledby="p-vault">
+                <div class="wrap scene-grid">
+                    <div class="scene-info">
+                        <p class="scene-num rv">01 / 05</p>
+                        <p class="vault-kicker rv">FLAGSHIP PROJECT / FINTECH</p>
+                        <h3 id="p-vault" class="rv">VAULT — Digital Banking</h3>
+                        <p class="kind rv">Full-stack · Transactional REST API</p>
+                        <p class="desc rv">An educational banking simulator focused on database integrity: authenticated account management, atomic money transfers, PostgreSQL row locking and a responsive banking interface. All funds are virtual.</p>
+                        <p class="desc rv">I built the original backend with AI mentorship, then used AI-assisted development to complete the transfer history, integration tests and frontend. I verified the core workflows locally.</p>
+                        <div class="links rv"><a class="btn btn-primary" href="https://github.com/zura-cb-svg/vault-digital-banking" target="_blank" rel="noopener noreferrer">Source code <span class="arr" aria-hidden="true">↗</span></a></div>
+                        <p class="vault-caption">Local demo verified · Public hosting not yet verified.</p>
+                    </div>
+                    <div>
+                        <figure class="vault-shot rv"><img src="./vault-dashboard.jpg" alt="VAULT demo dashboard displaying virtual balances, accounts and transaction history" loading="lazy" decoding="async"><figcaption>Dashboard screenshot · fictional demo data</figcaption></figure>
+                        <div class="vault-flow rv" aria-label="Backend architecture"><span>FastAPI / JWT</span><span>Transfer service</span><span>PostgreSQL</span></div>
+                        <dl class="spec-list">
+                            <div class="spec rv"><dt>Transactions</dt><dd><p class="val">Atomic transfers · Row-level locks</p><p class="note">Ordered locks, balance validation, ownership checks and rollback on failure.</p></dd></div>
+                            <div class="spec rv"><dt>Database</dt><dd><p class="val">PostgreSQL · SQLAlchemy · Alembic</p><p class="note">Decimal balances, relational models and paginated transfer history.</p></dd></div>
+                            <div class="spec rv"><dt>Security</dt><dd><p class="val">JWT · Argon2</p><p class="note">Authenticated account operations. Educational simulator, not a security-audited bank.</p></dd></div>
+                            <div class="spec rv"><dt>Quality</dt><dd><p class="val">16 / 16 tests passed</p><p class="note">Local PostgreSQL test suite, Docker Compose and GitHub Actions configuration.</p></dd></div>
+                            <div class="spec rv"><dt>Interface</dt><dd><p class="val">Responsive banking dashboard</p><p class="note">Demo funding, account management, internal transfers and history.</p></dd></div>
+                        </dl>
+                        <ul class="scene-tags rv" aria-label="Technologies"><li class="tag">Python</li><li class="tag">FastAPI</li><li class="tag">PostgreSQL</li><li class="tag">SQLAlchemy</li><li class="tag">Alembic</li><li class="tag">JWT</li><li class="tag">Docker</li><li class="tag">Pytest</li><li class="tag">JavaScript</li></ul>
+                    </div>
+                </div>
+            </article>
+
             <!-- BETWEEN — Director's Cut -->
             <article class="scene" aria-labelledby="p-between">
                 <div class="wrap scene-grid">
                     <div class="scene-info">
-                        <p class="scene-num rv">01 / 04</p>
+                        <p class="scene-num rv">02 / 05</p>
                         <h3 id="p-between" class="rv" style="--i: 1">BETWEEN — Director’s Cut</h3>
                         <p class="kind rv" style="--i: 2">Full-stack · Interactive demo</p>
                         <p class="desc rv" style="--i: 3">
@@ -1548,7 +1588,7 @@
                     <div class="scene-info">
 
                         <p class="scene-num rv">
-                            02 / 04
+                            03 / 05
                         </p>
 
                         <h3
@@ -1695,7 +1735,7 @@
                     <div class="scene-info">
 
                         <p class="scene-num rv">
-                            03 / 04
+                            04 / 05
                         </p>
 
                         <h3
@@ -1843,7 +1883,7 @@
                     <div class="scene-info">
 
                         <p class="scene-num rv">
-                            04 / 04
+                            05 / 05
                         </p>
 
                         <h3
